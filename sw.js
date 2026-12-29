@@ -1,5 +1,5 @@
 // Menyimpan paparan sahaja. Data kelab sentiasa dibaca terus daripada pelayan.
-const VERSI = 'kepak-yuran-5';
+const VERSI = 'kepak-yuran-6';
 const ASAS = ["./", "config.js", "api.js", "pasang.js", "manifest.webmanifest", "img/gambar-1.webp", "img/gambar-2.webp", "img/gambar-3.webp", "img/gambar-4.webp", "img/ikon-192.png", "img/ikon-512.png", "img/ikon-apple.png", "img/ikon-maskable.png", "img/logo.png"];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSI).then(c => c.addAll(ASAS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== VERSI && x.startsWith('kepak-yuran')).map(x => caches.delete(x)))).then(() => self.clients.claim())));
