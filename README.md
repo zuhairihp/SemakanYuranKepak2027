@@ -10,6 +10,7 @@ Paparan dihoskan di GitHub Pages. Semua data kekal dalam Google Sheet kelab dan 
 |---|---|
 | `index.html` | Paparan laman |
 | `config.js` | Alamat Apps Script |
+| `manifest.webmanifest`, `sw.js`, `pasang.js` | Pemasangan sebagai aplikasi |
 | `api.js` | Penghubung kepada Apps Script |
 | `img/` | Logo dan gambar |
 | `apps-script/Kod.gs` | Salinan kod pelayan untuk rujukan |
@@ -20,6 +21,13 @@ Paparan dihoskan di GitHub Pages. Semua data kekal dalam Google Sheet kelab dan 
 2. **Deploy > Manage deployments > ikon pensel > New version > Deploy**. Pastikan **Execute as: Me** dan **Who has access: Anyone**.
 3. Salin alamat yang berakhir dengan `/exec` ke dalam `config.js`.
 4. Di GitHub: **Settings > Pages > Deploy from a branch > main > / (root) > Save**.
+
+## Pasang sebagai aplikasi
+
+- **Android (Chrome):** buka laman, tekan **Pasang aplikasi**, atau menu tiga titik > **Install app**.
+- **iPhone (Safari):** tekan **Kongsi > Add to Home Screen > Add**.
+
+Selepas mengubah mana-mana fail, tukar nombor `VERSI` dalam `sw.js` supaya telefon mengambil paparan baharu.
 
 ## Keselamatan
 

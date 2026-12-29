@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Semakan yuran KePAK",
+  "short_name": "KePAK Yuran",
+  "description": "Semak status yuran Kelab Pensyarah dan AKP",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a4f20",
+  "theme_color": "#062b11",
+  "icons": [
+    {
+      "src": "img/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/ikon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
