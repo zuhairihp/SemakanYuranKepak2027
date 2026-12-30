@@ -32,3 +32,7 @@ Selepas mengubah mana-mana fail, tukar nombor `VERSI` dalam `sw.js` supaya telef
 ## Keselamatan
 
 Repo ini boleh dibaca oleh umum. Jangan muat naik fail Excel, no. kad pengenalan, kata laluan, resit atau ID Google Sheet. ID Google Sheet hanya ditulis dalam projek Apps Script, bukan di sini.
+
+## Kod QR pembayaran
+
+Muat naik gambar kod QR ke folder `img` dengan nama tepat `qr-bayaran.png` (atau `qr-bayaran.jpg`). Laman GitHub dan laman Apps Script membaca gambar yang sama. Untuk menukar kod QR, muat naik fail baharu dengan nama yang sama. Hanya pemilik repo boleh menukarnya.
